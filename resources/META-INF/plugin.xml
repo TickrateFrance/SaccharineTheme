@@ -1,0 +1,63 @@
+<!-- Plugin Configuration File. Read more: https://plugins.jetbrains.com/docs/intellij/plugin-configuration-file.html -->
+<idea-plugin>
+    <!-- Unique identifier of the plugin. It should be FQN. It cannot be changed between the plugin versions. -->
+    <id>fr.tickrate.saccharine</id>
+    <version>1.0.0</version>
+
+    <!-- Public plugin name should be written in Title Case.
+         Guidelines: https://plugins.jetbrains.com/docs/marketplace/best-practices-for-listing.html#plugin-name -->
+    <name>Saccharine</name>
+    <category>UI</category>
+
+    <!-- A displayed Vendor name or Organization ID displayed on the Plugins Page. -->
+    <vendor email="contact@tickrate.fr" url="https://tickrate.fr/">TickrateFrance</vendor>
+
+    <idea-version since-build="252.25557"/>
+
+    <!-- Description of the plugin displayed on the Plugin Page and IDE Plugin Manager.
+         Guidelines: https://plugins.jetbrains.com/docs/marketplace/best-practices-for-listing.html#plugin-description -->
+    <description><![CDATA[
+        <p>
+            <b>Saccharine</b> is a candy-toned theme pack for IntelliJ-based IDEs,
+            created by <b>Pralexio</b> and published by <b>TickrateFrance</b>.
+        </p>
+        <p>
+            It brings a soft pink, purple, and cream visual identity to the IDE while keeping
+            the editor, tool windows, popups, menus, and controls consistently styled.
+            Saccharine is designed for developers who want a sweeter interface with a clear,
+            expressive syntax palette.
+        </p>
+        <p>
+            The pack includes three matching variants:
+        </p>
+        <ul>
+            <li><b>Saccharine</b> - a dark purple-black theme with bright pink and violet accents.</li>
+            <li><b>Saccharine Medium</b> - a muted mauve variant for a softer dark experience.</li>
+            <li><b>Saccharine Light</b> - a warm cream variant with pink highlights and gentle contrast.</li>
+        </ul>
+        <p>
+            Website: <a href="https://tickrate.fr/">tickrate.fr</a>
+        </p>
+    ]]></description>
+
+    <!-- Short summary of new features and bugfixes in the latest plugin version.
+         Displayed on the Plugin Page and IDE Plugin Manager. Simple HTML elements can be included between <![CDATA[  ]]> tags. -->
+    <change-notes><![CDATA[
+        <p>Initial release of Saccharine.</p>
+        <ul>
+            <li>Added Saccharine, Saccharine Medium, and Saccharine Light themes.</li>
+            <li>Included matching editor color schemes for all variants.</li>
+            <li>Styled core IDE UI areas including tool windows, menus, popups, tabs, notifications, and controls.</li>
+        </ul>
+    ]]></change-notes>
+
+    <!-- Product and plugin compatibility requirements.
+         Read more: https://plugins.jetbrains.com/docs/intellij/plugin-compatibility.html -->
+    <depends>com.intellij.modules.platform</depends>
+
+    <extensions defaultExtensionNs="com.intellij">
+        <themeProvider id="2b5af980-8056-495b-a237-823bc774fe23" path="/theme/SaccharineTheme.theme.json"/>
+        <themeProvider id="f9674024-130b-4d3c-a339-0e05638daade" path="/theme/SaccharineLight.theme.json"/>
+        <themeProvider id="0b44db11-9041-4702-8af3-279ad8e7c374" path="/theme/SaccharineMedium.theme.json"/>
+    </extensions>
+</idea-plugin>
